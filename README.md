@@ -53,8 +53,18 @@ The dashboard provides an overview of current hiring patterns in India and helps
 ```text
 JobPulse-India-Job-Market-Analytics/
 │
+├── README.md
 ├── jobanalysis.pbix
-└── README.md
+│
+├── data/
+│   ├── 2026_job.csv
+│   ├── cleaned_job_market.csv
+│   ├── skills_summary.csv
+│   └── standardized_skills.csv
+│
+└── scripts/
+    ├── main.py
+    └── skills.py
 
 Dashboard
 
